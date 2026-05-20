@@ -1,9 +1,5 @@
 # RIT Student Participation Prediction Model
 
-![Status](https://img.shields.io/badge/Status-Complete-brightgreen) ![Python](https://img.shields.io/badge/Python-3.9-blue) ![Last Updated](https://img.shields.io/badge/Last%20Updated-2024-blue) ![License](https://img.shields.io/badge/License-MIT-green)
-
-**Quick Read:** 3 minutes | **Dataset:** 8,558 students | **Model Accuracy:** 86.97% | **Production Ready:** Yes
-
 ## Table of Contents
 - [Overview](#overview)
 - [The Problem](#the-problem)
@@ -22,8 +18,6 @@
 ## Overview
 
 Predictive model identifying at-risk students in RIT opportunities using machine learning. 47.2% of applicants never participate despite being accepted. This analysis uncovers the barriers and builds a classifier to flag students for early intervention.
-
-**Built during:** Excellerate Data Analytics Internship (RIT 1304 AI course, Week 2-3)
 
 ## The Problem
 
