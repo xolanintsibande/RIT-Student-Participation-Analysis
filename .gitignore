@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Sensitive or large data
+data/raw/
+data/processed/*.csv
+
+# Model artifacts
+models/
+*.pkl
+*.joblib
+
+# Operating system
+.DS_Store
+Thumbs.db
