@@ -4,7 +4,6 @@ This folder contains charts, model-evaluation artifacts, and analysis outputs.
 
 ## Required charts
 
-Add the following PNG files here:
 
 - engagement_by_category.png
 - application_trends.png
