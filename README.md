@@ -118,6 +118,24 @@ Opportunity category accounted for 51.5% of Random Forest feature importance. Fe
 - Jupyter Notebook
 - scikit-learn
 
+
+## To explore the analysis:
+
+jupyter notebook notebooks/
+
+Run the notebooks in this order:
+
+01_data_exploration.ipynb
+
+02_feature_engineering.ipynb
+
+03_model_training.ipynb
+
+## Disclaimer
+
+This was a team-based academic internship project. The repository reflects my EDA and feature-engineering contributions. Model development and evaluation were collaborative. Recommendations are exploratory and should be validated with domain experts before implementation.
+
+
 ## How to run
 
 ```bash
